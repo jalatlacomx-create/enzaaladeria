@@ -1,0 +1,6 @@
+{
+  "name": "EnZaaladeria POS & ERP",
+  "description": "Sistema punto de venta, KDS en cocina, logística de entregas con mapa Leaflet y ERP de inventarios para EnZaaladeria en Zaachila y Xoxocotlán, Oaxaca.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
